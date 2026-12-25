@@ -100,6 +100,6 @@ fc /b test.txt resultat.txt
 ## Auteurs
 
 Projet réalisé par : 
-*Aya Oumoussa* -- *Mhdiya Elghan*
-*Othmane Laasri* -- *Mohamed Saddoun*
-Université : *Université Internationale Bleue*
+- **Aya Oumoussa** -- **Mhdiya Elghan**
+- **Othmane Laasri** -- **Mohamed Saddoun**
+- Université : **Université Internationale Bleue**
