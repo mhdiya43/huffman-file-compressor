@@ -1,0 +1,26 @@
+2. Les équipements réseau à connaître
+
+
+Hub (concentrateur)
+- Répète le signal sur tous les autres ports.
+- Ne choisit pas le destinataire.
+- Tous les appareils partagent un seul domaine de collision.
+
+
+
+
+Switch (commutateur)
+- Utilise les adresses MAC.
+- Envoie généralement les trames vers le port du destinataire connu.
+- Chaque port constitue un domaine de collision distinct.
+- Par défaut, les ports d'un même VLAN restent dans le même domaine de diffusion.
+
+
+
+
+
+Routeur
+- Utilise les adresses IP.
+- Relie des réseaux différents.
+- Sépare les domaines de diffusion.
+- Choisit le chemin vers le réseau de destination grâce à sa table de routage.
